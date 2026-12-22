@@ -65,5 +65,5 @@ and a suggested correction.
 
 ## License
 
-Atlas Mists of Pandaria is released under the GNU General Public License (GPL).
-See the license text included with the addon for the full terms.
+Atlas Mists of Pandaria is released under the GNU General Public License (GPL), version 2 or
+(at your option) any later version. See the `LICENSE` file for the full license text.

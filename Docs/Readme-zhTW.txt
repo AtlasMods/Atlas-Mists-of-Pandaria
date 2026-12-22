@@ -35,15 +35,15 @@ Furthermore, while the built-in maps mark the locations of some major bosses,
 ========
 
 Atlas 的官方網站是:
-http://www.atlasmod.com/
+https://atlasmods.github.io/
 
 如有疑問或是需要任何的支援，請造訪我們的論壇:
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 ========
 = 授權 =
 ========
 
-Atlas 是基於 GNU 的 General Public License (GPL) 來發行的.
-完整的授權資訊請參閱: gpl-v2-zhTW.txt 或英文原文 gpl-v2-enUS.txt
+Atlas 是基於 GNU 的 General Public License (GPL) 第 2 版或 (由您選擇) 任何更新版本來發行的.
+完整的授權資訊請參閱: LICENSE

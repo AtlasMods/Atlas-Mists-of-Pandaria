@@ -89,7 +89,7 @@ Atlas 本身就有4个这样的增强插件（即战场地图、地下城分布�
 * 将压缩包解压缩到魔兽世界所在目录。
 * 你的解压缩软件必须开启保持目录结构功能。
 * 如果你有任何疑惑，请阅读常见问题解答：
-* http://www.atlasmod.com/phpBB3/viewtopic.php?t=3
+* https://atlasmods.github.io/
 
 
 
@@ -109,7 +109,7 @@ Atlas 本身就有4个这样的增强插件（即战场地图、地下城分布�
 = 官方网站 =
 ============
 
-http://www.atlasmod.com/
+https://atlasmods.github.io/
 
 
 
@@ -117,7 +117,7 @@ http://www.atlasmod.com/
 = 联系方式 =
 ============
 
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 
@@ -125,5 +125,5 @@ http://www.atlasmod.com/phpBB3/
 = 许可 =
 ========
 
-Atlas 遵循 GNU 通用公共许可证（GPL）发布。
-有关该许可的详细信息请查看：gpl-v2-zhCN.txt
+Atlas 遵循 GNU 通用公共许可证（GPL）第 2 版或（由您选择）任何更新版本发布。
+有关该许可的详细信息请查看：LICENSE
