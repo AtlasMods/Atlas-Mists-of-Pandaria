@@ -13,6 +13,7 @@
 - Readme: clarified that free distribution is required by Blizzard's add-on policy, not by the license
 - Readme: replaced the links to the old atlasmod.com website and forum, which are no longer in use
 - German and Russian Readme: the map pack download link now points to the Atlas website instead of the GitHub wiki
+- Readme: updated the GitHub links, as the Atlas repositories have moved to https://github.com/AtlasMods
 
 ## v1.55.00 (Dec. 01, 2026)
 
