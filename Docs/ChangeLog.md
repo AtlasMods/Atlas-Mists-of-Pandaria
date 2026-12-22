@@ -12,6 +12,7 @@
 - Added the GPLv2 license text as `LICENSE` in the addon root folder
 - Readme: clarified that free distribution is required by Blizzard's add-on policy, not by the license
 - Readme: replaced the links to the old atlasmod.com website and forum, which are no longer in use
+- German and Russian Readme: the map pack download link now points to the Atlas website instead of the GitHub wiki
 
 ## v1.55.00 (Dec. 01, 2026)
 
